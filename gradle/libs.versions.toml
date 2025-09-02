@@ -1,0 +1,11 @@
+[versions]
+gradle = "9.0.0"
+kotlin = "2.2.0"
+slf4j = "2.0.17"
+
+[libraries]
+gradle-tooling-api = { module = "org.gradle:gradle-tooling-api", version.ref = "gradle" }
+slf4j-simple = { module = "org.slf4j:slf4j-simple", version.ref = "slf4j" }
+
+[plugins]
+kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
